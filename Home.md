@@ -1,0 +1,1 @@
+<img width="688" alt="image" src="https://github.com/TabP27/Membership-Retention/assets/75450537/93fcac3e-9c6b-4a7d-8494-8c25af6b0bb8">
