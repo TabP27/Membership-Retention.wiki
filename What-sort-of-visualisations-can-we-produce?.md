@@ -9,5 +9,11 @@
 ![image](https://github.com/TabP27/Membership-Retention/assets/75450537/737bd1fb-a6eb-4cb3-8503-1cc35d7463a0)
 
 2. This shows:
-- how retention, lapse, renewal vary with membership category.
+- how retention, lapse, and renewal vary with membership category.
+- where/when there is opportunity to improve a membership offering to boost numbers.
  
+![image](https://github.com/TabP27/Membership-Retention/assets/75450537/5730ec12-e004-42d4-b645-cdfc16a841c6)
+
+3. This shows:
+- the portion of memberships that are in each category by month
+- how this varies by membership category (using the slicer on the right)
